@@ -1,0 +1,12 @@
+{
+  "title": "NOISE-MODEL-WITNESS",
+  "description": "Compare noise-model predictions to matched observations and calibration epochs using independently readable result packs.",
+  "creators": [
+    {
+      "name": "Šotek, Miroslav",
+      "orcid": "0009-0009-3560-0851"
+    }
+  ],
+  "license": "AGPL-3.0-or-later",
+  "upload_type": "software"
+}
