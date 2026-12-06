@@ -5,12 +5,35 @@ Commercial license available
 © Code 2020–2026 Miroslav Šotek. All rights reserved.
 ORCID: 0009-0009-3560-0851
 Contact: www.anulum.li | protoscience@anulum.li
-NOISE-MODEL-WITNESS — repository construction preview
+NOISE-MODEL-WITNESS — repository foundation
 -->
-# Construction sequence
 
-Attach a Q01 pack and calibration snapshot to a named simulator. Produce paired ideal/noisy/observed metrics within one measured epoch.
+# Roadmap
 
-A different epoch or unmatched observable cannot generate a model-validity score. Show the model losing to a simple baseline without hiding the case.
+## Current foundation
 
-Install the candidate outside the source tree, verify a real consumer and exercise withdrawal before proposing an independent release.
+**Being qualified:**
+- repository identity and legal texts;
+- architecture and governance;
+- native documentation;
+- dedicated validation tools.
+
+**Domain capabilities and claims:** empty.
+
+## Capability milestones
+
+1. **Workload classes and tolerance registration.**
+2. **Paired circuit sets and per-metric certificates.**
+3. **Epoch tables across campaigns** and the Studio view.
+
+**Enrolled with every implementation change:**
+- strict native typing and linting;
+- native documentation;
+- meaningful statement and branch coverage;
+- affected boundary tests and benchmarks.
+
+**Requires its own evidence and explicit approval:**
+- any live or hardware campaign;
+- public activation and release.
+
+No availability date is promised. No performance or productivity gain is promised either.

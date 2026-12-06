@@ -5,14 +5,41 @@ Commercial license available
 © Code 2020–2026 Miroslav Šotek. All rights reserved.
 ORCID: 0009-0009-3560-0851
 Contact: www.anulum.li | protoscience@anulum.li
-NOISE-MODEL-WITNESS — repository construction preview
+NOISE-MODEL-WITNESS — repository foundation
 -->
-# Repository boundary
 
-Status: proposed construction profile.
+# Decision: keep independent noise-model validation in Noise Model Witness
 
-Compare noise-model predictions to matched observations and calibration epochs using independently readable result packs.
+## Context
 
-Attach a Q01 pack and calibration snapshot to a named simulator. Produce paired ideal/noisy/observed metrics within one measured epoch.
+Noise models are often judged on data chosen after the fact, or on a different calibration than the one they claim to represent. An independent tool that registers tolerances first and pairs circuits by calibration identity makes model validity a checked, dated claim.
 
-Acceptance requires this independent check: A different epoch or unmatched observable cannot generate a model-validity score. Show the model losing to a simple baseline without hiding the case.
+## Decision
+
+**What Noise Model Witness owns:**
+- certificate;
+- workload class;
+- paired circuit set;
+- tolerance reference;
+- epoch table.
+
+**What it imports:** none from the group's other repositories; it reads their public records by digest.
+
+**Owned elsewhere:**
+
+| Responsibility | Owner |
+|---|---|
+| execution and result packs | SCPN QC HAL and QPU Result Pack |
+| simulation of noisy circuits | SCPN QC Sim |
+| error mitigation | SCPN QC Mitigation |
+
+## Consequences
+
+**What can be qualified now:** repository governance and validation tooling, before domain code exists.
+
+**What it cannot qualify:** unimplemented schemas, checks or records.
+
+**Architectural consequences:**
+- Tolerances are registered before the data.
+- Certificates are dated and tied to calibration epochs.
+- A dependency between the group's repositories is a pinned local release (a wheel and its digest), never a sibling path or an editable install, and it points one way only.

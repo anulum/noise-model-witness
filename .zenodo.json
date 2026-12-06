@@ -1,12 +1,19 @@
 {
-  "title": "NOISE-MODEL-WITNESS",
-  "description": "Compare noise-model predictions to matched observations and calibration epochs using independently readable result packs.",
   "creators": [
     {
+      "affiliation": "ANULUM",
       "name": "Šotek, Miroslav",
       "orcid": "0009-0009-3560-0851"
     }
   ],
+  "description": "Architecture-only repository validation tooling and design for an independent tool that certifies how far a noise model or digital twin sits from a real device, against tolerances registered before the data, across calibration epochs. No certificate or record schema is released.",
+  "keywords": [
+    "noise models",
+    "digital twins",
+    "quantum devices",
+    "model validation"
+  ],
   "license": "AGPL-3.0-or-later",
+  "title": "Noise Model Witness",
   "upload_type": "software"
 }
