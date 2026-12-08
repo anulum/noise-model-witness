@@ -22,7 +22,7 @@ from typing import TextIO, TypedDict, cast
 
 from bootstrap_native_tools import bootstrap_native_tools
 
-PROVENANCE_SHA256 = "0a2aecf7ec66b435b9ad324ebbb1e9d23f7d2b34d1c5d415e148e9ddaac1c6e8"
+PROVENANCE_SHA256 = "1f5fa1e6fead8de113243a32a8b8a0a28ba514bf1aa02763701481e02f0b3ae8"
 MAX_INPUT_BYTES = 2_097_152
 
 
@@ -150,7 +150,7 @@ def validate_dependency_alignment(root: Path) -> DependencyReport:
     Notes
     -----
     The receipt is selected by a digest compiled into maintained source before
-    it is decoded. Its complete 104-package graph, active version constraints,
+    it is decoded. Its complete 120-package graph, active version constraints,
     extras closure, licences and source-artifact lock membership were checked
     when selecting the source. Runtime compares every original METADATA byte.
     It also requires the selected interpreter and executable console

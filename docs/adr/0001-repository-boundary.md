@@ -17,6 +17,7 @@ Noise models are often judged on data chosen after the fact, or on a different c
 ## Decision
 
 **What Noise Model Witness owns:**
+
 - certificate;
 - workload class;
 - paired circuit set;
@@ -40,6 +41,7 @@ Noise models are often judged on data chosen after the fact, or on a different c
 **What it cannot qualify:** unimplemented schemas, checks or records.
 
 **Architectural consequences:**
+
 - Tolerances are registered before the data.
 - Certificates are dated and tied to calibration epochs.
 - A dependency between the group's repositories is a pinned local release (a wheel and its digest), never a sibling path or an editable install, and it points one way only.

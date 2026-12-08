@@ -23,11 +23,13 @@ Foundation qualification is in progress.
 ## Future domain inputs
 
 **Supplied data, with no authority.** The following inputs are treated strictly as supplied data:
+
 - noise models and digital twins;
 - device result packs;
 - workload definitions.
 
 They grant no authority to:
+
 - set a tolerance after seeing the data;
 - compare across calibration epochs;
 - hide a loss to a baseline.

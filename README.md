@@ -33,6 +33,7 @@ Noise Model Witness is part of the **SCPN Quantum Computing Systems** group (SCP
 There is no certify or compare command, no registered record format, and no noise-model certificate or epoch table.
 
 **What does not exist yet:**
+
 - a workload class or its CI;
 - a paired circuit set or tolerance record;
 - a certificate or epoch table;
@@ -62,6 +63,7 @@ There is no certify or compare command, no registered record format, and no nois
 **Downstream:** library and command-line users, and the Studio typed-document viewer, read its certificates by digest.
 
 **Explicit non-claims and operating boundaries:**
+
 - A different calibration epoch or an unmatched observable cannot produce a model-validity score.
 - A model that loses to a simple baseline is shown losing; no case is hidden.
 - It is independent of what it checks: it never imports another repository's internals and reads only public records and releases, by digest.
@@ -69,6 +71,7 @@ There is no certify or compare command, no registered record format, and no nois
 ## Current tooling
 
 Repository controls inspect:
+
 - metadata and source attribution;
 - workflows and dependency alignment;
 - native documentation and repository inventory;
@@ -91,6 +94,7 @@ None of the planned record schemas is registered or qualified by this foundation
 Read [Architecture](ARCHITECTURE.md), [support](SUPPORT.md), [security reporting](SECURITY.md) and [citation metadata](CITATION.cff).
 
 **Not claimed:**
+
 - a hosted service, released package or DOI;
 - a public CI status;
 - a noise-model certificate, a tolerance reference or an epoch table.
@@ -116,6 +120,7 @@ Source is licensed under [AGPL-3.0-or-later](LICENSE). A commercial licence is a
 </p>
 
 ## Text and data mining reservation
+
 The rightsholder, Miroslav Šotek (ANULUM), expressly reserves the use of the
 works in this repository for text and data mining, including the collection of
 this content for, and its use in, training, fine-tuning or evaluating machine
