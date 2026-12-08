@@ -4312,7 +4312,7 @@
       ".pre-commit-config.yaml": "582a49a8f03e67e33ee07c8563c54339061b2a30d061c92d66adaa52ce90b34d",
       "Makefile": "4abaf592d237a815943f404ce577df3f5dae7576210904256b25dd5e09dce62f",
       "native-tool-provenance.json": "920359ee6df992fb164e73fbffefe0b5362b10489a66cab1d2c4b8b742079548",
-      "pyproject.toml": "20e2e191777e0e5cbaa7dbcacaa10882dbab067964da06becdee3bbf0f4252db",
+      "pyproject.toml": "d2638579953526e531ef7a70b6001cc978abf18817d21da7c57a2c36e6101654",
       "requirements-dev.in": "869fa2fa559359d38827cbc2b2a22d21f8acc649d6f9e5511f894bfef9b4f7f9",
       "requirements-dev.txt": "678b637de855045339fd75847cf7a4c5996627e4b9b43930a2dc74c79972ba24",
       "requirements-rejection.in": "e8aaa265b3c476d7f452c6b01df4bf3cf102a8f06e1b0fbe5b3d8c83ea1ab96c",

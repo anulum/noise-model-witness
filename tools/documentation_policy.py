@@ -20,7 +20,7 @@ MAX_BYTES = 2_097_152
 SELECTED_INPUTS = {
     "mkdocs.yml": "5b26088d9035841f227665fb6de088e233d535a5b293ef415be9ae78276b2111",
     "tools/documentation_hooks.py": "9b40a485adf7588a9cc0f854380d564b3e49f8511256969229772bbd45edaf7c",
-    "CITATION.cff": "c9caa4a5eb3cf109c23a7373c67237c9bcf6ac52af98229a9647fa65ce578446",
+    "CITATION.cff": "e0b9c69d1e966f42877276b2027a7cc268351c11556564f8826b99f48c838d63",
     ".zenodo.json": "c2733163460c695b9f1d522a15f5123a864e5d50dc9399995575d676cc5bc0a5",
 }
 ROOT_DOCUMENTS = frozenset(
@@ -86,8 +86,11 @@ FORBIDDEN_TEXT = re.compile(
 )
 # The public README carries exactly three static support badges with live targets:
 # GitHub Sponsors, Buy Me a Coffee and the AGPL licence. Any other shields image is refused.
+# The one DOI the documents may cite is the concept DOI of the repository's own Zenodo archive,
+# which resolves to the newest release; every other DOI, including a longer number, is refused.
 UNSUPPORTED_CLAIM = re.compile(
-    r"10\.\d{4,9}/|doi\.org/|"
+    r"10\.(?!5281/zenodo\.24981617(?!\d))\d{4,9}/|"
+    r"doi\.org/(?!10\.5281/zenodo\.24981617(?!\d))|"
     r"img\.shields\.io/(?!badge/(?:"
     r"Sponsor-GitHub%20Sponsors-ea4aaa\?logo=githubsponsors&logoColor=white"
     r"|Buy%20Me%20a%20Coffee-anulum-ffdd00\?logo=buymeacoffee&logoColor=black"

@@ -17,6 +17,7 @@
   "datePublished": "2026-12-08",
   "description": "Architecture-only repository validation tooling and design for an independent tool that certifies how far a noise model or digital twin sits from a real device, against tolerances registered before the data, across calibration epochs. No certificate or record schema is released.",
   "developmentStatus": "https://www.repostatus.org/#concept",
+  "identifier": "https://doi.org/10.5281/zenodo.24981617",
   "issueTracker": "https://github.com/anulum/noise-model-witness/issues",
   "keywords": [
     "noise models",
