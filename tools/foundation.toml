@@ -1,0 +1,23 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Commercial license available
+# © Concepts 1996–2026 Miroslav Šotek. All rights reserved.
+# © Code 2020–2026 Miroslav Šotek. All rights reserved.
+# ORCID: 0009-0009-3560-0851
+# Contact: www.anulum.li | protoscience@anulum.li
+# NOISE-MODEL-WITNESS — repository facts of the shared foundation tools
+
+[repository]
+name = "NOISE-MODEL-WITNESS"
+scope = "local_scaffold"
+code_paths = ["tools", "tests"]
+
+[schedule]
+scorecard_cron = "23 3 * * 1"
+
+[pins]
+"dependency-provenance.json" = "9e2b688ecca03395a35739d935084d68dbed0ef1fd915fc58429abb4adafbf27"
+"native-tool-provenance.json" = "920359ee6df992fb164e73fbffefe0b5362b10489a66cab1d2c4b8b742079548"
+"workflow-provenance.json" = "fdda4f19a2ff4772d15e12851cf67f226a84783a252ff3921e9c2e8188b28427"
+
+[sizes]
+"native-tool-provenance.json" = 8254
