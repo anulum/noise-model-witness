@@ -16,9 +16,9 @@
   "qualified_owned_schema_ids": [],
   "repository_name": "NOISE-MODEL-WITNESS",
   "tooling_python": {
-    "actual_version": "3.13.16",
+    "actual_version": "3.13.18",
     "design_baseline": "3.13",
-    "development_lock_sha256": "f663754aa02432358b663d0c91a9717cc79a03774589c0a8fc2139fe99e18f43",
+    "development_lock_sha256": "665a5b2797c402f926a31bbc8168e034db8ac4d37006ddb3fca69de5e822bc8b",
     "supported_range": ">=3.13.16,<3.14"
   },
   "validation_profile": {
