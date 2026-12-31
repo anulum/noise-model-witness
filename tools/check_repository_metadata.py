@@ -22,7 +22,7 @@ REPOSITORY_NAME = "NOISE-MODEL-WITNESS"
 LIFECYCLE = "public_repository"
 #: The canonical public remote: the lower-case repository name under the owner account.
 PUBLIC_REMOTE = "https://github.com/anulum/noise-model-witness"
-LOCK_SHA256 = "2d8306a9e3da135713a55830059e8c78d2fb07fa4f4043c57ac91331d2ce37c8"
+LOCK_SHA256 = "ca16616a7bdd7b5eb8c9fd408631a5e58035fa4559bae6195e3687206a2dccbb"
 MAX_INPUT_BYTES = 1_048_576
 #: The five record schemas this repository plans to own and byte-host, in contract order.
 PLANNED_OWNED_SCHEMA_IDS = (
